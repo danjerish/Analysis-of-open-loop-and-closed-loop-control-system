@@ -20,8 +20,6 @@ Therefore, Closed loop transfer function, (C(S))/(R(S))=300/(S^2+10S+320)
 
 ### Closed loop System
 
-## Simulink:
-
 ## Procedure:
 	Open MATLAB software
 	Open a new script file.
@@ -29,16 +27,22 @@ Therefore, Closed loop transfer function, (C(S))/(R(S))=300/(S^2+10S+320)
 	Save and Execute the program.
 	Analyse the result.
 ## Output:
-### Open Loop System:
-### Closed Loop System:
+### Open Loop System
+
+<img width="748" height="570" alt="image" src="https://github.com/user-attachments/assets/0e33ba5b-5206-4799-b21c-a5e996a997ef" />
+
+### Closed Loop System
+
+<img width="755" height="570" alt="image" src="https://github.com/user-attachments/assets/f7fe4670-2551-421d-bcb7-8651913db975" />
+
 ## Result:
 Thus the open loop and closed loop system are analysed and the following conclusions are arrived.
 ### Open loop system
-Steady State Error = <br>
-Settling Time = 
+Steady State Error =0.95 <br>
+Settling Time = 2.3s
 ### Closed loop System
-Steady State Error = <br>
-Settling Time = 
+Steady State Error =0.062 <br>
+Settling Time = 1.22s
 
 
 
